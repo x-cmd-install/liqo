@@ -14,15 +14,15 @@ x install liqo
 
 ## Code insight
 
-Total: **157,945** lines of code across **1429** files in the top 5 languages.
+Total: **158,200** lines of code across **1430** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 96,394 | 25,710 | 18,838 | 1228 |
-| Yaml | 50,555 | 538 | 347 | 135 |
+| Go | 96,643 | 25,760 | 18,895 | 1229 |
+| Yaml | 50,556 | 538 | 347 | 135 |
 | Json | 4,233 | 0 | 0 | 2 |
 | Svg | 3,784 | 24 | 19 | 24 |
-| Sh | 1,919 | 613 | 547 | 40 |
+| Sh | 1,924 | 613 | 548 | 40 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.3.0` (2026-10-30)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-08
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 1,502 · **Forks**: 164 · **Open issues**: 367 · **Contributors**: 69
+- **Stars**: 1,503 · **Forks**: 164 · **Open issues**: 367 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 2389 · **Open PRs**: 63 · **Closed issues**: 303 · **Open issues**: 64 · **Commits**: 2975
+- **Releases**: 60 · **Merged PRs**: 2392 · **Open PRs**: 61 · **Closed issues**: 304 · **Open issues**: 63 · **Commits**: 2978
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 20 | 1 | 5 | 0 |
-| last60d | 2026-10-07 | 1 | 19 | 26 | 2 | 11 | 0 |
-| 90d | 2026-09-07 | 1 | 28 | 31 | 5 | 12 | 0 |
-| last180d | 2026-06-09 | 2 | 58 | 45 | 10 | 15 | 0 |
-| 360d | 2025-12-11 | 7 | 147 | 57 | 15 | 23 | 0 |
-| last720d | 2024-12-16 | 10 | 263 | 63 | 36 | 43 | 386 |
+| 30d | 2026-11-08 | 0 | 7 | 18 | 2 | 4 | 6 |
+| last60d | 2026-10-09 | 1 | 21 | 24 | 3 | 10 | 25 |
+| 90d | 2026-09-09 | 1 | 30 | 28 | 6 | 11 | 40 |
+| last180d | 2026-06-11 | 2 | 61 | 42 | 11 | 12 | 74 |
+| 360d | 2025-12-13 | 7 | 150 | 55 | 16 | 22 | 178 |
+| last720d | 2024-12-18 | 10 | 263 | 61 | 37 | 42 | 383 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for liqo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:54Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:26:40Z._
