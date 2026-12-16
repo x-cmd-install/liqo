@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,506 · **Forks**: 165 · **Open issues**: 368 · **Contributors**: 69
+- **Stars**: 1,506 · **Forks**: 166 · **Open issues**: 370 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 2394 · **Open PRs**: 62 · **Closed issues**: 305 · **Open issues**: 63 · **Commits**: 2980
+- **Releases**: 60 · **Merged PRs**: 2394 · **Open PRs**: 66 · **Closed issues**: 305 · **Open issues**: 65 · **Commits**: 2980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 7 | 14 | 1 | 5 | 8 |
-| last60d | 2026-10-16 | 1 | 15 | 23 | 3 | 9 | 24 |
-| 90d | 2026-09-16 | 1 | 29 | 29 | 5 | 12 | 37 |
-| last180d | 2026-06-18 | 2 | 61 | 43 | 10 | 13 | 74 |
-| 360d | 2025-12-20 | 5 | 150 | 55 | 17 | 22 | 180 |
-| last720d | 2024-12-25 | 9 | 257 | 62 | 38 | 42 | 338 |
+| 30d | 2026-11-16 | 0 | 7 | 16 | 1 | 7 | 8 |
+| last60d | 2026-10-17 | 1 | 15 | 27 | 3 | 11 | 24 |
+| 90d | 2026-09-17 | 1 | 28 | 33 | 5 | 14 | 37 |
+| last180d | 2026-06-19 | 2 | 60 | 47 | 10 | 15 | 74 |
+| 360d | 2025-12-21 | 5 | 150 | 59 | 17 | 24 | 180 |
+| last720d | 2024-12-26 | 9 | 257 | 66 | 38 | 44 | 338 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for liqo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:28:41Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:51:09Z._
