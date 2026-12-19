@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 8 | 15 | 1 | 7 | 9 |
-| last60d | 2026-10-19 | 1 | 15 | 27 | 3 | 11 | 25 |
-| 90d | 2026-09-19 | 1 | 28 | 33 | 5 | 14 | 38 |
-| last180d | 2026-06-21 | 2 | 61 | 47 | 10 | 15 | 75 |
-| 360d | 2025-12-23 | 5 | 151 | 59 | 17 | 23 | 181 |
-| last720d | 2024-12-28 | 9 | 257 | 66 | 38 | 44 | 338 |
+| 30d | 2026-11-19 | 0 | 8 | 15 | 1 | 7 | 9 |
+| last60d | 2026-10-20 | 1 | 15 | 27 | 3 | 11 | 25 |
+| 90d | 2026-09-20 | 1 | 27 | 32 | 5 | 14 | 38 |
+| last180d | 2026-06-22 | 2 | 61 | 47 | 10 | 15 | 75 |
+| 360d | 2025-12-24 | 5 | 151 | 59 | 17 | 23 | 181 |
+| last720d | 2024-12-29 | 9 | 257 | 66 | 38 | 44 | 338 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for liqo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:50:26Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:40:22Z._
